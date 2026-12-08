@@ -32,19 +32,22 @@ The application allows users to enter a description, amount, date, transaction t
 
 The form allows users to enter a description, amount, date, transaction type, and category.
 
-![Add Transaction Form](screenshots/transaction-form.webp)
+<img width="1907" height="916" alt="add transaction" src="https://github.com/user-attachments/assets/e70a9dcc-1f16-48ad-8309-f8b508f7ca34" />
+
 
 ### 2. Financial Overview
 
 The financial overview displays the total income, total expenses, and current balance.
 
-![Financial Overview](screenshots/financial-overview.webp)
+<img width="1880" height="903" alt="Financial overview" src="https://github.com/user-attachments/assets/e47bb900-81ba-45aa-bb96-55c5c9d0d724" />
+
 
 ### 3. Transaction History
 
 The transaction history displays the recorded entries and provides a delete option for each transaction.
 
-![Transaction History](screenshots/transaction-history.webp)
+<img width="1898" height="912" alt="Transaction history" src="https://github.com/user-attachments/assets/64b431a9-7adb-416a-910f-6bfeaf2059b2" />
+
 
 ## 🛠️ Technologies Used
 
